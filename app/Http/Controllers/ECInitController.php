@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Item;
 use Illuminate\Http\Request;
 
 class ECInitController extends Controller
@@ -9,6 +10,8 @@ class ECInitController extends Controller
     //
     public function index(){
 
-        return view('ECInit');
+        $items = Item::all();
+
+        return view('ECInit',compact('items'));
     }
 }

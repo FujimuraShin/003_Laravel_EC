@@ -15,6 +15,7 @@ return new class extends Migration
             $table->bigIncrements('id');
             $table->string('itemName');
             $table->string('itemDetail');
+            $table->string('itemImageName');
             $table->unsignedInteger('itemPrice');
             $table->unsignedInteger('itemStock');
 

@@ -3,12 +3,16 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Item;
 
 class ECDetailController extends Controller
 {
     //
     public function index(){
 
-        return view('ECDetail');
+
+        $items = Item::all();
+
+        return view('ECDetail',compact('items'));
     }
 }
