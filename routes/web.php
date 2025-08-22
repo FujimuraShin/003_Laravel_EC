@@ -3,7 +3,7 @@
 use Illuminate\Support\Facades\Route;
 
 use App\Http\Controllers\ECInitController;
-use App\Http\Controllers\ECDetailController;
+
 
 /*
 Route::get('/', function () {
@@ -20,4 +20,4 @@ Route::get('/',function(){
 
 Route::get('/',[ECInitController::class,'index'])->name('ECInit');
 
-Route::get('/detail',[ECDetailController::class,'index'])->name('ECDetail');
+Route::get('/{id}',[ECInitController::class,'show'])->name('show');

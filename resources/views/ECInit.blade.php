@@ -2,39 +2,44 @@
 <html>
 <head>
     <title>Laravel EC Init View</title>
+
+      <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap JS (必要なら) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
-    <h1>Laravel EC Init View --商品一覧画面--</h1>
+    <h1 class="text-center text-primary">--Laravel EC Init View --商品一覧画面-- 2025-08-21-Thr-193032</h1>
+    <button type="button" class="btn btn-danger">Danger</button>
+    
     @csrf
 
-    <div>
-        @foreach($items as $item)
 
-            <p>
-                 <a href = "{{ route('ECDetail') }}">
-                    <img src="{{ asset('images/'.$item->itemImageName) }}" alt="Clock Image">
-                </a>
-            </p>
-            <p>{{ $item -> itemName }}</p>
-            <p>{{ $item -> itemPrice }}円</p>
-        @endforeach
-</div>
+    <div class="container text-center">
+        <div class="row row-cols-3">
+            <div class="col">
+                 @foreach($items as $item)
+                    <div class="card m-4 shadow" style="width: 18rem;">
+                   
+                        <a href = "{{ route('show', $item -> id) }}">
+                            <img src="{{ asset('images/'.$item->itemImageName) }}" alt="" width="285px" height="285px">
+                         </a>
+                        <div class="card-body">
+                            <p class="card-text text-center">
+                                {{ $item -> itemName }}
+                            </p>
+                            <p class="card-text text-center">
+                                {{ $item -> itemPrice }}円
+                            </p>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
 
-
-    <!--
-    <a href = "{{ route('ECDetail') }}">
-        <img src="{{ asset('images/Clock.jpg') }}" alt="Clock Image">
-    </a>
-    <p>海外舶来の、高級時計</p>
-    <p>1,8000円</p>
-
-
-    <a href = "{{ route('ECDetail') }}">
-        <img src="{{ asset('images/DeskLight.jpg') }}" alt="DeskLightt Image">
-    </a>
-    <p>アンティーク製のデスクライト</p>
-    <p>1,6000円</p>
--->
+   
 
 
 </body>

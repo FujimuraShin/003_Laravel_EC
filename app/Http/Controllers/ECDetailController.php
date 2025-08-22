@@ -8,11 +8,5 @@ use App\Models\Item;
 class ECDetailController extends Controller
 {
     //
-    public function index(){
-
-
-        $items = Item::all();
-
-        return view('ECDetail',compact('items'));
-    }
+    
 }

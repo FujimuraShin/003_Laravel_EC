@@ -14,4 +14,12 @@ class ECInitController extends Controller
 
         return view('ECInit',compact('items'));
     }
+
+
+     public function show($id){
+
+        $item = Item::find($id);
+
+        return view('show',compact('item'));
+    }
 }
