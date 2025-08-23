@@ -19,7 +19,7 @@
       <img src="{{ asset('images/'.$item->itemImageName) }}" alt="" width="285px" height="285px">
       <h3>{{ $item->itemDetail }}</h3><br/>
       <p>価格: {{ $item->itemPrice }}円</p><br/>
-      <a href="/" class="btn btn-primary">カートに入れる</a>
+      <a href="{{ route('cart', $item -> id) }}" class="btn btn-primary">カートに入れる</a>
       <a href="/" class="btn btn-primary">一覧に戻る</a>
     </div>
   </div>

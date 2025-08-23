@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 
 use App\Http\Controllers\ECInitController;
+use App\Http\Controllers\CartController;
 
 
 /*
@@ -20,4 +21,6 @@ Route::get('/',function(){
 
 Route::get('/',[ECInitController::class,'index'])->name('ECInit');
 
-Route::get('/{id}',[ECInitController::class,'show'])->name('show');
+Route::get('/show/{id}',[ECInitController::class,'show'])->name('show');
+
+Route::get('/cart/{id}',[CartController::class,'index'])->name('cart');
