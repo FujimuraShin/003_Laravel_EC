@@ -13,6 +13,16 @@
     <h1>Laravel EC Cart View --商品カート画面--</h1>
     @csrf
 
+    <style>
+        .img-hover-fade {
+            transition: opacity 0.3s ease;
+        }
+
+        .img-hover-fade:hover {
+            pacity: 0.7;
+        }
+    </style>
+
     @php
         $sum = 0;
     @endphp
@@ -41,6 +51,10 @@
         <p class="fs-1 fw-semibold">合計金額  :  {{ $sum }}円</p>
 
     </table>
+
+    <div class="d-flex justify-content-center">
+        <a href="/" class="btn btn-primary text-center">一覧に戻る</a>
+    </div>
 
 
     

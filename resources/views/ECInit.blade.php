@@ -15,15 +15,31 @@
     
     @csrf
 
+   <style>
+        .img-hover-zoom {
+            transition: transform 0.3s ease;
+        }
+        .img-hover-zoom:hover {
+            transform: scale(1.1);
+        }
+
+        .img-hover-fade {
+            transition: opacity 0.3s ease;
+        }
+
+        .img-hover-fade:hover {
+            opacity: 0.7;
+        }
+    </style>
 
     <div class="container text-center">
         <div class="row row-cols-3">
+            @foreach($items as $item)
             <div class="col">
-                 @foreach($items as $item)
                     <div class="card m-4 shadow" style="width: 18rem;">
                    
                         <a href = "{{ route('show', $item -> id) }}">
-                            <img src="{{ asset('images/'.$item->itemImageName) }}" alt="" width="285px" height="285px">
+                            <img src="{{ asset('images/'.$item->itemImageName) }}" class = "img-hover-fade" alt="" width="285px" height="285px">
                          </a>
                         <div class="card-body">
                             <p class="card-text text-center">
@@ -34,8 +50,9 @@
                             </p>
                         </div>
                     </div>
-                @endforeach
+                
             </div>
+            @endforeach
         </div>
     </div>
 

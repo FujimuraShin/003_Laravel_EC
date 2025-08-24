@@ -13,6 +13,7 @@
     <h1>Laravel EC DEtail View --商品詳細画面--</h1>
     @csrf
 
+
     <div class="container mt-4">
   <div class="card shadow">
     <div class="card-body text-center">
