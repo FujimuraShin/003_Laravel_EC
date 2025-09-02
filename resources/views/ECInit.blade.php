@@ -33,6 +33,14 @@
     </style>
 
     <div class="container text-center">
+        <video src="images/Tomato_plant_Large.mp4" loop autoplay muted ></video></video>
+            <video src="images/Phoenix.mp4" loop autoplay muted></video>
+            <video src="images/Live_chatbot.mp4" loop autoplay muted></video>
+            <video src="images/Phoenix.mp4" loop autoplay muted></video>
+        <video src="images/Tomato_plant_Large.mp4" loop autoplay muted ></video>
+    </div>
+
+    <div class="container text-center">
         <div class="row row-cols-3">
             @foreach($items as $item)
             <div class="col">

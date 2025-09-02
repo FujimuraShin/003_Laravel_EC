@@ -13,16 +13,7 @@
     <h1>Laravel EC Cart View --商品カート画面--</h1>
     @csrf
 
-    <style>
-        .img-hover-fade {
-            transition: opacity 0.3s ease;
-        }
-
-        .img-hover-fade:hover {
-            pacity: 0.7;
-        }
-    </style>
-
+    
     @php
         $sum = 0;
     @endphp

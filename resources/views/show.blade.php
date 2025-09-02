@@ -8,11 +8,14 @@
 
     <!-- Bootstrap JS (必要なら) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</head>
+
+    
+  </head>
 <body>
     <h1>Laravel EC DEtail View --商品詳細画面--</h1>
     @csrf
 
+    <video src="images/Live_chatbot.mp4"></video>
 
     <div class="container mt-4">
   <div class="card shadow">
@@ -25,10 +28,6 @@
     </div>
   </div>
 </div>
-
-
-
-    
 
 </body>
 </html>
