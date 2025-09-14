@@ -15,7 +15,7 @@
     <h1>Laravel EC DEtail View --商品詳細画面--</h1>
     @csrf
 
-    <video src="images/Live_chatbot.mp4"></video>
+    
 
     <div class="container mt-4">
   <div class="card shadow">
